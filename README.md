@@ -1,6 +1,6 @@
 # Deep Learning Journey
 
-![CI](https://github.com/OWNER/deep-learning-journey/actions/workflows/ci.yml/badge.svg)
+![CI](https://github.com/MartinMNKG/deep-learning-journey/actions/workflows/ci.yml/badge.svg)
 ![Python](https://img.shields.io/badge/python-3.12%20%7C%203.13-blue)
 ![License: MIT](https://img.shields.io/badge/license-MIT-green)
 
