@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.pytest_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Environments
+.venv/
+
+# Data, runs and checkpoints (never versioned)
+/data/
+/runs/
+*.pt
+*.pth
+*.ckpt
+*.onnx
+
+# Notebooks / IDE / OS
+.ipynb_checkpoints/
+.idea/
+.vscode/
+.DS_Store
+
+# Local tooling
+.superpowers/

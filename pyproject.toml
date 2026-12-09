@@ -1,0 +1,43 @@
+[build-system]
+requires = ["hatchling>=1.24"]
+build-backend = "hatchling.build"
+
+[project]
+name = "dlj"
+dynamic = ["version"]
+description = "Deep Learning Journey: neural networks from NumPy scratch to Transformers, one exercise at a time."
+readme = "README.md"
+requires-python = ">=3.12"
+license = "MIT"
+dependencies = [
+    "numpy>=2.0",
+    "scikit-learn>=1.5",
+    "matplotlib>=3.8",
+    "pandas>=2.2",
+]
+
+[project.optional-dependencies]
+dev = [
+    "torch>=2.5",
+    "pytest>=8.0",
+    "ruff==0.17.6",
+    "pre-commit>=3.7",
+]
+
+[tool.hatch.version]
+path = "src/dlj/__init__.py"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/dlj"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests", "exercises"]
+addopts = "-rs --import-mode=importlib -m \"not slow\""
+markers = ["slow: long training runs or dataset downloads (excluded from CI)"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py312"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B", "NPY"]
